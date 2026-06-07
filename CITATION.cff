@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+title: "papercast: a deterministic, $0-LLM PDF-to-Markdown pipeline for academic papers on HPC"
+message: "If you use this software, please cite it using these metadata."
+type: software
+authors:
+  - given-names: "Ahmet Ata"
+    family-names: "Ersoy"
+    email: "ataersoy97@gmail.com"
+license: Apache-2.0
+repository-code: "https://github.com/ataersoy/papercast"
+keywords:
+  - pdf-to-markdown
+  - mineru
+  - document-parsing
+  - hpc
+  - slurm
+  - scientific-literature
+version: "0.1.0"
+date-released: "2026-06-07"

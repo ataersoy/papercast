@@ -1,0 +1,25 @@
+# Build artifacts — large, machine-specific, never commit.
+.venv-mineru/
+.cache/
+out/
+env/cache.env
+*.manifest.json
+*.stdout.log
+__pycache__/
+*.pyc
+.DS_Store
+
+# Your local cluster settings (copied from config.example.env).
+config.env
+
+# SLURM job logs — keep the directory, ignore the logs.
+slurm/logs/*
+!slurm/logs/.gitkeep
+
+# User inputs/outputs — keep the directory skeleton, never commit papers or
+# generated files. The CC-BY demo (and its committed reference output) are exceptions.
+/papers/*.pdf
+/papers/markdown/*.md
+!/papers/markdown/tsiapkinis-2026-floating-zone-growth.md
+/papers/text/*.txt
+!/papers/text/tsiapkinis-2026-floating-zone-growth.txt

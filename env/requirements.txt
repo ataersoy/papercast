@@ -1,0 +1,20 @@
+# Pinned to freeze MinerU's content_list.json schema (see AGENT_BRIEFING.md §4).
+# The [core] extra pulls the pipeline backend.
+mineru[core]==3.2.3
+
+# ── PICK A TORCH BUILD THAT MATCHES YOUR GPU DRIVER ─────────────────────────────────
+# Torch must match your NODE's NVIDIA driver, NOT the newest CUDA. Left unpinned, mineru
+# pulls the latest torch wheel (currently a CUDA 13 build); if your driver is older you get
+# "CUDA driver too old", the GPU goes invisible, and MinerU fails.
+#
+# Find your driver's CUDA ceiling: run `nvidia-smi` and read the top-right "CUDA Version".
+# Then set cuXXX below to that or lower:  cu121 (12.1) · cu124 (12.4) · cu126 (12.6) ·
+# cu128 (12.8) · cu130 (13.0).  The default below targets CUDA 12.6 (works on driver >= 12.6).
+--extra-index-url https://download.pytorch.org/whl/cu126
+torch==2.12.0+cu126
+torchvision==0.27.0+cu126
+# ────────────────────────────────────────────────────────────────────────────────────
+
+# Used by scripts/render_pages.py to rasterize page images (optional human spot-check aid).
+# (MinerU already depends on PyMuPDF, but pin it so the bundle is self-describing.)
+PyMuPDF>=1.24

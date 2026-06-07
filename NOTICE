@@ -1,0 +1,30 @@
+papercast
+Copyright 2026 Ahmet Ata Ersoy
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+------------------------------------------------------------------------------
+Third-party dependencies and their licenses
+------------------------------------------------------------------------------
+
+This project orchestrates the following tools. Installing and running the
+pipeline pulls these as dependencies; their licenses govern their own code,
+not this project's source. Review them before redistributing a combined work.
+
+  * MinerU (mineru[core])        Apache License 2.0
+  * PyTorch (torch, torchvision) BSD 3-Clause License
+  * PyMuPDF (fitz)               GNU AGPL v3.0  ***copyleft — read below***
+
+>>> IMPORTANT: PyMuPDF is licensed under the GNU Affero General Public License
+    v3.0 (AGPL-3.0). PyMuPDF is used directly by `scripts/render_pages.py` and
+    by the fitz text-extraction step in the pipeline, and it is also a
+    transitive dependency of MinerU.
+
+    The AGPL is a strong copyleft license. While THIS project's own source is
+    Apache-2.0, anyone who conveys (distributes or offers over a network) a
+    work that combines it with PyMuPDF must comply with the AGPL-3.0 terms for
+    that combined work — including offering corresponding source. If that does
+    not fit your use, Artifex Software offers PyMuPDF under a separate
+    commercial license.
+
+    See: https://pymupdf.readthedocs.io/en/latest/about.html#license-and-copyright
